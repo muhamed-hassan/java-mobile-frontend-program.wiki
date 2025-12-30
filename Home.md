@@ -14,7 +14,6 @@
   - [Android SDK](https://en.wikipedia.org/wiki/Android_SDK)
 
 * [Web service](https://en.wikipedia.org/wiki/Web_service)
-
   - [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
   - [HTTP](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
   - [MIME Types](https://en.wikipedia.org/wiki/Media_type)
@@ -25,6 +24,8 @@
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
   - [XML](https://en.wikipedia.org/wiki/XML)
   - [Mobile elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-references-for-user-experience#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
+
+* [Overview about mobile applications development](https://github.com/muhamed-hassan/java-mobile-frontend-program/wiki/Mobile-applications-development)
 
 ***
 
