@@ -17,6 +17,8 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
+* [Template of integration with a REST endpoint](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-with-a-REST-endpoint)
+
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
   - [Mobile elements](https://github.com/muhamed-hassan/safe_planet/wiki/Useful-references-for-user-experience#some-examples-of-web-and-mobile-elements-that-shall-be-added-in-any-web-page-or-mobile-screen-to-build-a-real-world-app)
