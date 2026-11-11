@@ -17,7 +17,7 @@
 
 * [What is a web service?](https://github.com/muhamed-hassan/safe_planet/wiki/What-is-a-web-service%3F)
 
-* [Template of integration with RESTful endpoint(s)](https://github.com/muhamed-hassan/safe_planet/wiki/Template-of-integration-with-RESTful-endpoint(s))
+* [Template of integration with RESTful endpoint(s)](https://github.com/muhamed-hassan/restful_web-service_design/wiki/Template-of-integration-with-RESTful-endpoint(s))
 
 * [Mobile-Frontend](https://en.wikipedia.org/wiki/Mobile_app_development)
   - UI adopted [methodology](https://en.wikipedia.org/wiki/Single-page_application).
